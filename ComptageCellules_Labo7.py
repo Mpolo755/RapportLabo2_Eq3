@@ -1,5 +1,5 @@
 # ==== À MODIFIER SELON LA MACHINE : dossier qui contient les images .tif ====
-CHEMIN_IMAGES = r"C:\Users\pontr\OneDrive - polymtl\Lenovo IdeaPAD\Ecole\A2026\GBM3610\Rapport 2\Photos Microscope\GBM3610\Lab 7\TP7_eq3"
+CHEMIN_IMAGES = r"path"
 # ============================================================================
 
 """
